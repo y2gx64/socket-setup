@@ -6,6 +6,8 @@
   "dependencies": {
     "express": "^4.18.2",
     "node-gyp": "^10.0.1",
-    "crossenv": "6.0.0"
+    "crossenv": "6.0.0",
+    "gleap": "16.2.1"
+
   }
 }
